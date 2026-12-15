@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0D254C;
+  --color-secondary: #E2B857;
+}
+
+.font-serif {
+  font-family: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+}
+.font-sans {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
