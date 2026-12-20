@@ -1,7 +1,7 @@
 import { useState } from "react";
-import { ShineHorizontalLogo } from "../BrandLogo";
 import { Menu, X } from "lucide-react";
 import MobileMenu from "./MobileMenu";
+import Logo from "../../ui/Logo";
 
 const SiteHeader = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -15,13 +15,15 @@ const SiteHeader = () => {
               href="#"
               className="flex items-center gap-3.5 group focus:outline-none"
             >
-              <ShineHorizontalLogo />
+              <Logo type="horizontal" />
+
               <div className="hidden xl:block border-l border-slate-200 pl-3.5">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-primary leading-snug max-w-51.25">
                   School of Hospitality Integrated Education
                 </p>
               </div>
             </a>
+
             <nav className="px-2 hidden lg:flex items-center gap-7 text-[13px] font-semibold text-primary text-center">
               <a
                 href="#about"

@@ -1,4 +1,4 @@
-import { ShineStackedEmblem } from "../../layout/BrandLogo";
+import Logo from "../../ui/Logo";
 
 const AboutHeader = () => {
   return (
@@ -17,7 +17,7 @@ const AboutHeader = () => {
         </p>
       </div>
 
-      <ShineStackedEmblem />
+      <Logo type="vertical" />
     </div>
   );
 };
